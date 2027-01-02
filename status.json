@@ -1,11 +1,11 @@
 {
- "started": "2026-12-27T08:59:06+00:00",
+ "started": "2027-01-02T09:19:30+00:00",
  "scrape_ok": true,
  "message": "",
- "finished": "2026-12-27T09:27:45+00:00",
- "lists_downloaded": 668,
- "last_refresh": "2026-12-27",
- "results_stored": 3660198,
+ "finished": "2027-01-02T10:04:49+00:00",
+ "lists_downloaded": 1336,
+ "last_refresh": "2027-01-02",
+ "results_stored": 3660201,
  "seasons_complete": [
   2006,
   2007,
@@ -27,7 +27,8 @@
   2023,
   2024,
   2025,
-  2026
+  2026,
+  2027
  ],
  "seasons_missing": [],
  "history_complete": true
